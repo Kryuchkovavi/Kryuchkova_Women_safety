@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Women Safety — промо-сайт приложения</title>
+    <link rel="stylesheet" href="style/style.css">
+</head>
+
+
+
+<body>
+    <div id="floating-mascots"></div>
+    <header class="header">
+        <a class="header-logo" href="#hero" aria-label="Women Safety">
+            <img src="IMAGE/logo.png" alt="Women Safety">
+        </a>
+        <nav class="header-nav" aria-label="Навигация">
+            <a href="#hero">главное</a>
+            <a href="#reviews">отзывы</a>
+            <a href="#safety-map">карта</a>
+            <a href="#community">сообщество</a>
+            <a href="#open-chats">открытые чаты</a>
+        </nav>
+        <div class="header-actions">
+            <a href="#emergency">срочно помощь!</a>
+            <a href="#download-app">скачать</a>
+        </div>
+    </header>
+
+    <main>
+        <section class="section hero" id="hero">
+            <h1>WOMEN SAFETY</h1>
+            <img class="hero-mascot" src="IMAGE/mascot.png" alt="Маскот приложения">
+            <p class="hero-description">Women Safety — ваш помощник для безопасного передвижения по городу и сервис
+                быстрой помощи в опасной ситуации.</p>
+            <p class="scroll-hint">SCROLL DOWN</p>
+        </section>
+
+        <section class="section reviews" id="reviews">
+            <div class="section-title">
+                <h2>ОТЗЫВЫ</h2>
+                <p>
+                Истории девушек, которые уже используют Women Safety в повседневной жизни.
+                </p>
+            </div>
+            <div class="reviews-grid" id="reviews-grid" aria-label="Отзывы пользователей"></div>
+        </section>
+
+        <section class="section safety-map" id="safety-map">
+            <div class="section-title">
+                <h2>КАРТА БЕЗОПАСНОСТИ</h2>
+                <p>
+                Изучайте рейтинг районов и выбирайте наиболее безопасные маршруты.
+                </p>
+            </div>
+            <div class="map-layout">
+                <div class="map-frame">
+                    <img class="map-image" src="IMAGE/spb_map.png" alt="Карта Санкт-Петербурга" loading="lazy">
+                    <div class="map-marker" id="map-marker"></div>
+                    <div class="map-cover" aria-hidden="true"></div>
+                </div>
+                <aside class="districts-panel">
+                    <div class="districts-head">
+                        <h3>Рейтинг районов</h3>
+                        <span>18</span>
+                    </div>
+                    <div class="districts-list" id="districts-list"></div>
+                </aside>
+            </div>
+        </section>
+
+        <section class="section community" id="community">
+            
+            <div class="section-title">
+                <h2>СООБЩЕСТВО</h2>
+                <p>
+                Общайтесь, делитесь опытом и находите поддержку среди других участниц.
+                </p>
+            </div>
+            <div class="carousel" aria-label="Карусель сообщества">
+                <button class="carousel-btn prev" type="button" aria-label="Предыдущий отзыв">‹</button>
+                <div class="carousel-viewport" id="community-carousel">
+                    <div class="carousel-track" id="community-track"></div>
+                </div>
+                <button class="carousel-btn next" type="button" aria-label="Следующий отзыв">›</button>
+            </div>
+        </section>
+
+        <section class="section open-chats" id="open-chats">
+            <div class="section-title">
+                <h2>ОТКРЫТЫЕ ЧАТЫ</h2>
+                <p>
+                Находите попутчиц и оставайтесь на связи в любой ситуации.
+                </p>
+            </div>
+            <div class="chats-layout">
+                <div class="typing-description" id="typing-text"></div>
+                <div class="chat-app">
+                    <div class="chat-header">
+                        <span class="chat-back">‹</span>
+                        <div>
+                            <h3>Выбери свой чат</h3>
+                            <p>87 участниц</p>
+                        </div>
+                    </div>
+                    <div class="chat-body" id="chat-body">
+                        <div class="message incoming">
+                            <b>Марина</b>
+                            <span>Кто идет сегодня от метро до Лиговского?</span>
+                            <small>20:11</small>
+                        </div>
+                        <div class="message outgoing hidden-message">
+                            <span>Я рядом, можем пройти вместе.</span>
+                            <small>20:12</small>
+                        </div>
+                        <div class="message incoming hidden-message">
+                            <b>Алина</b>
+                            <span>Фонари там уже починили, маршрут отмечен зеленым.</span>
+                            <small>20:14</small>
+                        </div>
+                    </div>
+                    <div class="chat-footer">
+                        <input type="text" placeholder="Ответить..." disabled>
+                        <button type="button" aria-label="Отправить">↗</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section emergency" id="emergency">
+            <h2>ТЕБЕ ТРЕБУЕТСЯ СРОЧНО ПОМОЩЬ?</h2>
+            <div class="sos-container">
+                <svg class="sos-progress-svg" viewBox="0 0 100 100">
+                    <circle class="sos-progress-bg" cx="50" cy="50" r="45" />
+                    <circle class="sos-progress-bar" cx="50" cy="50" r="45" />
+                </svg>
+                <button class="sos-btn" type="button">SOS</button>
+            </div>
+            <strong>Удерживайте 3 секунды</strong>
+            <p>Мы отправим вашу геолокацию в экстренные службы.</p>
+            <div class="sos-success-alert" id="sos-success-alert">
+                <h3>СИГНАЛ SOS ОТПРАВЛЕН!</h3>
+                <p>Координаты переданы службам спасения и доверенным контактам.</p>
+            </div>
+        </section>
+
+        <section class="section download-app" id="download-app">
+            <div class="section-title">
+                <h2>СКАЧАТЬ ПРИЛОЖЕНИЕ</h2>
+                <p>Women Safety — ваш помощник для безопасного передвижения по городу и сервис
+                    быстрой помощи в опасной ситуации.</p>
+            </div>
+            <div class="video-placeholder">
+                <video controls>
+                    <source src="VIDEO/promo.mp4" type="video/mp4">
+                </video>
+            </div>
+            <a class="download-button" href="#">Скачать приложение</a>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="footer-icons">
+            <a href="#">
+                <img src="IMAGE/vk.jpg" alt="VK">
+            </a>
+
+            <a href="#">
+                <img src="IMAGE/tg.jpg" alt="Telegram">
+            </a>
+
+            <a href="#">
+                <img src="IMAGE/MAX.jpg" alt="YouTube">
+            </a>
+        </div>
+        <div class="footer-links">
+            <a href="mailto:women_safety@mail.com">Свяжитесь с нами<br>women_safety@mail.com</a>
+            <a href="#">Техническая<br>поддержка</a>
+            <a href="#">Политика конфиденциальности<br>Пользовательское соглашение</a>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/gsap.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3/dist/ScrollTrigger.min.js"></script>
+    <script src="js/script.js"></script>
+</body>
+
+</html>
